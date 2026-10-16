@@ -7,7 +7,7 @@
 
 > First, install the **``XSession``** plugin for your Unreal Engine version. You can download it in the **``Epic Games Launcher``**. If you downloaded the plugin from another source, place it in the **``Plugins``** folder inside your project. The path will look like this: **``YourProject/Plugins/XSession``**.
 
-> Open your project and enable the XSession plugin. After enabling, **``Unreal Engine``** must be restarted!
+> Open your project and enable the **``XSession``** plugin. After enabling, **``Unreal Engine``** must be restarted!
 
 > > <img width="436" height="387" alt="image" src="https://github.com/user-attachments/assets/661a6ceb-4eee-42fb-9ab9-4e4f15698c46" />
 
