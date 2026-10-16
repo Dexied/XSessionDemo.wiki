@@ -16,7 +16,7 @@
 ***
 ***
 
-# **Session creation**
+# **Create Session**
 
 > To create a session, call the XSessionCreate function.
 
@@ -33,6 +33,64 @@
 > You can disable **``bAutoStart``** in the **``XSessionCreate``** function, and then if the session was created successfully, manually decide whether to start the session or end it using the **``XSessionStart``** or **``XSessionEnd``** functions.
 
 > > <img width="827" height="375" alt="image" src="https://github.com/user-attachments/assets/787c69c6-eb61-4b89-b5dc-91e3a2e058ad" />
+
+***
+***
+
+
+# **Find Session**
+
+> You can find sessions using the XSessionFind function.
+
+> > <img width="339" height="499" alt="image" src="https://github.com/user-attachments/assets/3e3b6395-ddf4-472f-aa0e-72b7d2282547" />
+
+***
+
+> You can add search conditions based on the attributes that are set during XSessionCreate.
+
+> > <img width="887" height="624" alt="image" src="https://github.com/user-attachments/assets/7fcb3975-e9a8-4833-9e1e-91d7f51c1d74" />
+
+***
+
+> Several sorting functions.
+
+> > <img width="725" height="566" alt="image" src="https://github.com/user-attachments/assets/6204c693-6bab-4f7c-9406-86556bf835d9" />
+
+***
+
+> Functions for parsing the results.
+
+> > <img width="601" height="789" alt="image" src="https://github.com/user-attachments/assets/ee7a06f2-1c5f-46ac-8a03-45dc98ac46f7" />
+
+***
+
+> Functions for filtering the results.
+
+> > <img width="607" height="770" alt="image" src="https://github.com/user-attachments/assets/77492cea-1664-4fca-8c96-37b5b31cd090" />
+
+***
+
+> Functions for finding attributes.
+
+> > <img width="832" height="732" alt="image" src="https://github.com/user-attachments/assets/ef330e51-bc06-4bdd-8b5d-6aff20da73a1" />
+
+***
+***
+
+# **Join Session**
+
+> You can connect to a session using the **``XSessionJoin``** function. You can pass an **``Option``** that will be available in the **``GameMode``** during connection. This is usually done using **``?``**, for example **``?SkinID=100?Name=DEXIED``**
+
+> > <img width="288" height="229" alt="image" src="https://github.com/user-attachments/assets/2c725503-e170-4125-a427-911ebc0f4feb" />
+
+***
+***
+
+# **Destroy Session**
+
+> You can destroy a session using **``XSessionDestroy``**.
+
+> > <img width="210" height="163" alt="image" src="https://github.com/user-attachments/assets/bc5543e5-9004-40f4-a3ae-45096bd46aae" />
 
 ***
 ***
