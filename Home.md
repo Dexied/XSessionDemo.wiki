@@ -80,6 +80,12 @@
 
 > > <img width="269" height="205" alt="image" src="https://github.com/user-attachments/assets/463df5c0-2ff9-4845-b2ba-5f8a58c95f47" />
 
+***
+
+> You can also find a session by a specific **``Id``** using the **``FindSessionById``** function. For example, if you are using Steam, this will be the player's SteamId.
+
+> > <img width="797" height="561" alt="image" src="https://github.com/user-attachments/assets/d8d5439e-d297-4d61-bbb2-37d277ac4daf" />
+
 
 ***
 ***
@@ -101,4 +107,11 @@
 
 ***
 ***
+
+# Other
+
+> You can find many other functions by searching for XSession in the Blueprint graph.
+
+> > <img width="411" height="410" alt="image" src="https://github.com/user-attachments/assets/ffbc22ff-e89c-407b-bb91-9cf370d4eca3" />
+
 
