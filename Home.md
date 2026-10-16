@@ -75,6 +75,13 @@
 > > <img width="832" height="732" alt="image" src="https://github.com/user-attachments/assets/ef330e51-bc06-4bdd-8b5d-6aff20da73a1" />
 
 ***
+
+> You can cancel the session search using the **``XSessionCancelFind``** function.
+
+> > <img width="269" height="205" alt="image" src="https://github.com/user-attachments/assets/463df5c0-2ff9-4845-b2ba-5f8a58c95f47" />
+
+
+***
 ***
 
 # **Join Session**
